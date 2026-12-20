@@ -30,7 +30,7 @@
     "agent-memory",
     "cordis"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.15.0"
   },
