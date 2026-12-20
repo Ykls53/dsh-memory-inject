@@ -1,5 +1,7 @@
 # dsh-memory-inject
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 **给 DeepSeek Harness 加一套「记得住」的记忆：三层常驻 + 一张记忆地图，一处也不用你操心。**
 
 大多数 agent 记忆插件只做检索：把对话存成流水账，下次靠语义搜索捞回来。
