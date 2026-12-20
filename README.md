@@ -499,4 +499,4 @@ dsh plugin --profile desktop remove dsh-memory-inject
 
 ## 许可
 
-MIT
+MITNC-1.0 (MIT + No Claude). See `LICENSE`.
